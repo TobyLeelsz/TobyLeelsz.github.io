@@ -1,3 +1,9 @@
+- title: 'On the Feature Evolution of Temporal Difference Learning'
+  url: http://arxiv.org/abs/2611.35245
+  authors: 'Yuxiao Yang, **Shangzhe Li**, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang'
+  venue: arXiv Preprint
+  category: preprints
+  oral: false
 - title: 'Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models'
   url: https://openreview.net/forum?id=afU6OolFcZ
   authors: 'Hao Wei, **Shangzhe Li**, Nils Thuerey'
