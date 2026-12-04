@@ -5,7 +5,7 @@
   category: preprints
   oral: false
 - title: 'Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models'
-  url: https://openreview.net/forum?id=afU6OolFcZ
+  url: https://arxiv.org/abs/2611.37497
   authors: 'Hao Wei, **Shangzhe Li**, Nils Thuerey'
   venue: NeurIPS 2026
   category: publications
