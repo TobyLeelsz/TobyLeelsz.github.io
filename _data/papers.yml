@@ -1,3 +1,9 @@
+- title: 'Extreme-Value Calibrated Q-Learning for Diffusion-Based Offline Reinforcement Learning'
+  url: https://arxiv.org/abs/2612.10124
+  authors: 'Xinming Gao †, **Shangzhe Li** †, Weitong Zhang'
+  venue: arXiv Preprint
+  category: preprints
+  oral: false
 - title: 'Inference-Time Weak-to-Strong Transfer for Efficient Distillation'
   url: http://arxiv.org/abs/2611.35245
   authors: 'Yuxiao Yang, **Shangzhe Li**, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang'
