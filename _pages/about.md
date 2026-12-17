@@ -50,6 +50,9 @@ I study reinforcement learning and imitation learning, connecting theoretical fo
 <section id="news" class="site-section news-section" markdown="1">
 <h2>News</h2>
 <ul class="news-list">
+<li><time datetime="2026-12">2026.12</time><div markdown="1">
+One paper has been accepted by ICLR 2027.
+</div></li>
 <li><time datetime="2026-09">2026.09</time><div markdown="1">
 Two papers have been accepted by NeurIPS 2026.
 </div></li>
